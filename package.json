@@ -1,0 +1,47 @@
+{
+  "name": "tianxingxing",
+  "productName": "TianXingXing",
+  "version": "1.0.0",
+  "private": true,
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "pack:win": "vite build && electron-builder --win portable --x64"
+  },
+  "build": {
+    "appId": "dev.tendokei.tianxingxing",
+    "productName": "TianXingXing",
+    "electronVersion": "33.4.11",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**",
+      "dist/**"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "artifactName": "TianXingXing.exe",
+      "signAndEditExecutable": false
+    }
+  },
+  "description": "天星星：镜桥救援 Windows 单机版",
+  "author": "tendokei421-eng",
+  "dependencies": {},
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "lucide-react": "^0.510.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5.7.3",
+    "vite": "^8.3.7"
+  }
+}
